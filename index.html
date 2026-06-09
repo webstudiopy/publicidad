@@ -23,159 +23,160 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
 
 body{
     background:#001a72;
+    display:flex;
+    justify-content:center;
     overflow-x:hidden;
 }
 
 .hero{
     position:relative;
-    min-height:100vh;
+    width:100%;
+    max-width:430px;
     background:
-    radial-gradient(circle at top,#198cff 0%,#0048ff 40%,#00186d 100%);
+    radial-gradient(circle at top,#2493ff 0%,#0055ff 45%,#00186d 100%);
     overflow:hidden;
 }
 
 .hero::before{
     content:"";
     position:absolute;
-    width:900px;
-    height:900px;
+    width:500px;
+    height:500px;
     border-radius:50%;
     background:rgba(0,221,255,.08);
-    top:-300px;
-    right:-300px;
+    top:-250px;
+    right:-250px;
 }
 
 .hero::after{
     content:"";
     position:absolute;
-    width:700px;
-    height:700px;
+    width:400px;
+    height:400px;
     border-radius:50%;
     background:rgba(0,221,255,.06);
-    bottom:-300px;
-    left:-300px;
+    bottom:-200px;
+    left:-200px;
 }
 
 .container{
     position:relative;
     z-index:2;
-    max-width:1200px;
-    margin:auto;
-    padding:50px 25px 80px;
+    width:100%;
+    padding:20px 18px 30px;
 }
 
 .logo{
     display:block;
-    margin:auto;
-    width:300px;
-    max-width:90%;
+    width:180px;
+    margin:0 auto 15px;
 }
 
 .badge{
-    margin:30px auto;
     display:block;
     width:max-content;
-    padding:12px 25px;
+    margin:10px auto 20px;
+    padding:10px 20px;
     border-radius:999px;
-    border:1px solid rgba(255,255,255,.15);
+    color:#8eefff;
     background:rgba(255,255,255,.08);
-    color:#7ee7ff;
+    border:1px solid rgba(255,255,255,.1);
+    font-size:13px;
     font-weight:600;
     letter-spacing:2px;
 }
 
 h1{
     text-align:center;
-    color:#fff;
-    font-size:clamp(55px,8vw,110px);
+    color:white;
+    font-size:48px;
     font-weight:900;
     line-height:1;
-    margin-top:10px;
-    text-transform:uppercase;
 }
 
 .subtitulo{
     text-align:center;
-    color:#78e8ff;
-    font-size:clamp(22px,3vw,38px);
+    color:#7ce8ff;
+    font-size:18px;
     font-weight:700;
-    margin-top:20px;
-}
-
-.descripcion{
-    max-width:850px;
-    margin:30px auto;
-    text-align:center;
-    color:#fff;
-    font-size:22px;
-    line-height:1.8;
+    margin-top:10px;
 }
 
 .fibra{
     text-align:center;
-    font-size:130px;
-    margin:20px 0;
+    font-size:90px;
+    margin:15px 0;
     color:#7ee7ff;
     text-shadow:
-    0 0 20px #00cfff,
-    0 0 40px #00cfff,
-    0 0 80px #00cfff;
+        0 0 15px #00cfff,
+        0 0 30px #00cfff;
+}
+
+.descripcion{
+    text-align:center;
+    color:white;
+    font-size:15px;
+    line-height:1.7;
+    margin-bottom:20px;
 }
 
 .beneficios{
-    margin-top:50px;
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:25px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
 }
 
 .beneficio{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:15px;
+    padding:14px;
     color:white;
     text-align:center;
-    padding:20px;
 }
 
 .beneficio i{
-    font-size:55px;
-    color:#71e5ff;
-    margin-bottom:15px;
-    display:block;
+    font-size:28px;
+    color:#72e7ff;
+    margin-bottom:5px;
 }
 
 .beneficio h3{
-    font-size:24px;
-    margin-bottom:10px;
+    font-size:18px;
+    margin-bottom:5px;
 }
 
 .beneficio p{
+    font-size:13px;
     opacity:.9;
-    line-height:1.6;
 }
 
 .cta{
-    text-align:center;
-    margin-top:60px;
+    margin-top:20px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
 }
 
 .btn{
-    display:inline-flex;
+    display:flex;
     align-items:center;
-    gap:12px;
-    padding:20px 45px;
+    justify-content:center;
+    gap:10px;
+    width:100%;
+    padding:14px;
     border-radius:999px;
     text-decoration:none;
     color:white;
+    font-size:15px;
     font-weight:700;
-    font-size:22px;
     background:linear-gradient(90deg,#00cfff,#008cff);
-    box-shadow:
-    0 0 20px rgba(0,221,255,.5),
-    0 0 40px rgba(0,221,255,.3);
+    box-shadow:0 0 15px rgba(0,221,255,.35);
     transition:.3s;
 }
 
 .btn:hover{
-    transform:translateY(-4px);
+    transform:translateY(-2px);
 }
 
 .linea1,
@@ -184,44 +185,28 @@ h1{
     position:absolute;
     height:2px;
     background:linear-gradient(90deg,transparent,#57deff,transparent);
-    opacity:.4;
+    opacity:.25;
 }
 
 .linea1{
-    width:700px;
-    top:20%;
-    left:-100px;
+    width:500px;
+    top:25%;
+    left:-150px;
     transform:rotate(15deg);
 }
 
 .linea2{
-    width:900px;
+    width:500px;
     top:55%;
-    right:-250px;
-    transform:rotate(-12deg);
+    right:-150px;
+    transform:rotate(-15deg);
 }
 
 .linea3{
-    width:800px;
-    bottom:15%;
+    width:500px;
+    bottom:20%;
     left:-150px;
-    transform:rotate(8deg);
-}
-
-@media(max-width:768px){
-
-    h1{
-        font-size:58px;
-    }
-
-    .descripcion{
-        font-size:18px;
-    }
-
-    .fibra{
-        font-size:80px;
-    }
-
+    transform:rotate(10deg);
 }
 
 </style>
@@ -252,12 +237,10 @@ h1{
     <div class="fibra">
         <i class="fa-solid fa-wifi"></i>
     </div>
-
-    <p class="descripcion">
-        Disfrutá de una experiencia de conexión rápida,
-        estable y confiable para tu hogar, trabajo,
-        entretenimiento y todos tus dispositivos.
-    </p>
+<p class="descripcion">
+Internet de fibra óptica para hogares y negocios.
+Disfrutá de streaming, gaming, videollamadas y trabajo remoto con una conexión rápida y estable.
+</p>
 
     <div class="beneficios">
 
