@@ -1,0 +1,115 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#031d6b;
+  overflow:hidden;
+}
+
+.hero{
+  min-height:100vh;
+  position:relative;
+  background:
+  radial-gradient(circle at top,#1c8cff,#0036d9 50%,#00145a);
+}
+
+.logo{
+  width:250px;
+}
+
+header{
+  padding:40px;
+  text-align:center;
+}
+
+.contenido{
+  max-width:900px;
+  margin:auto;
+  text-align:center;
+  color:#fff;
+  padding:20px;
+}
+
+.tag{
+  color:#6fd7ff;
+  font-weight:700;
+  letter-spacing:3px;
+}
+
+h1{
+  font-size:75px;
+  font-weight:900;
+  margin-top:15px;
+}
+
+h2{
+  color:#73dbff;
+  margin-top:10px;
+  font-size:30px;
+}
+
+p{
+  max-width:700px;
+  margin:25px auto;
+  font-size:22px;
+  line-height:1.7;
+}
+
+.beneficios{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+  margin-top:40px;
+}
+
+.beneficios div{
+  font-size:24px;
+  font-weight:600;
+}
+
+.beneficios i{
+  color:#49d2ff;
+  font-size:40px;
+
+  /* SIN FONDO */
+  background:none;
+  border:none;
+  box-shadow:none;
+
+  margin-right:12px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:50px;
+  background:#00aaff;
+  color:#fff;
+  text-decoration:none;
+  padding:18px 45px;
+  border-radius:50px;
+  font-size:22px;
+  font-weight:700;
+}
+
+.fibras{
+  position:absolute;
+  left:-150px;
+  bottom:-150px;
+  width:600px;
+  height:600px;
+  border-radius:50%;
+  background:
+  radial-gradient(circle,
+  rgba(0,200,255,.9),
+  rgba(0,200,255,.15),
+  transparent 70%);
+  filter:blur(20px);
+}
+body{
+   overflow-x:hidden;
+   overflow-y:auto;
+}

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SPYnet Fibra Óptica</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#001a72;
+    overflow-x:hidden;
+}
+
+.hero{
+    position:relative;
+    min-height:100vh;
+    background:
+    radial-gradient(circle at top,#198cff 0%,#0048ff 40%,#00186d 100%);
+    overflow:hidden;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:900px;
+    height:900px;
+    border-radius:50%;
+    background:rgba(0,221,255,.08);
+    top:-300px;
+    right:-300px;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:700px;
+    height:700px;
+    border-radius:50%;
+    background:rgba(0,221,255,.06);
+    bottom:-300px;
+    left:-300px;
+}
+
+.container{
+    position:relative;
+    z-index:2;
+    max-width:1200px;
+    margin:auto;
+    padding:50px 25px 80px;
+}
+
+.logo{
+    display:block;
+    margin:auto;
+    width:300px;
+    max-width:90%;
+}
+
+.badge{
+    margin:30px auto;
+    display:block;
+    width:max-content;
+    padding:12px 25px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.15);
+    background:rgba(255,255,255,.08);
+    color:#7ee7ff;
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+h1{
+    text-align:center;
+    color:#fff;
+    font-size:clamp(55px,8vw,110px);
+    font-weight:900;
+    line-height:1;
+    margin-top:10px;
+    text-transform:uppercase;
+}
+
+.subtitulo{
+    text-align:center;
+    color:#78e8ff;
+    font-size:clamp(22px,3vw,38px);
+    font-weight:700;
+    margin-top:20px;
+}
+
+.descripcion{
+    max-width:850px;
+    margin:30px auto;
+    text-align:center;
+    color:#fff;
+    font-size:22px;
+    line-height:1.8;
+}
+
+.fibra{
+    text-align:center;
+    font-size:130px;
+    margin:20px 0;
+    color:#7ee7ff;
+    text-shadow:
+    0 0 20px #00cfff,
+    0 0 40px #00cfff,
+    0 0 80px #00cfff;
+}
+
+.beneficios{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.beneficio{
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.beneficio i{
+    font-size:55px;
+    color:#71e5ff;
+    margin-bottom:15px;
+    display:block;
+}
+
+.beneficio h3{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.beneficio p{
+    opacity:.9;
+    line-height:1.6;
+}
+
+.cta{
+    text-align:center;
+    margin-top:60px;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:20px 45px;
+    border-radius:999px;
+    text-decoration:none;
+    color:white;
+    font-weight:700;
+    font-size:22px;
+    background:linear-gradient(90deg,#00cfff,#008cff);
+    box-shadow:
+    0 0 20px rgba(0,221,255,.5),
+    0 0 40px rgba(0,221,255,.3);
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+.linea1,
+.linea2,
+.linea3{
+    position:absolute;
+    height:2px;
+    background:linear-gradient(90deg,transparent,#57deff,transparent);
+    opacity:.4;
+}
+
+.linea1{
+    width:700px;
+    top:20%;
+    left:-100px;
+    transform:rotate(15deg);
+}
+
+.linea2{
+    width:900px;
+    top:55%;
+    right:-250px;
+    transform:rotate(-12deg);
+}
+
+.linea3{
+    width:800px;
+    bottom:15%;
+    left:-150px;
+    transform:rotate(8deg);
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:58px;
+    }
+
+    .descripcion{
+        font-size:18px;
+    }
+
+    .fibra{
+        font-size:80px;
+    }
+
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+<div class="linea1"></div>
+<div class="linea2"></div>
+<div class="linea3"></div>
+
+<div class="container">
+
+    
+    <img src="logo.png" class="logo" alt="SPYnet">
+
+    <span class="badge">
+        INTERNET DE FIBRA ÓPTICA
+    </span>
+
+    <h1>SPYNET</h1>
+
+    <div class="subtitulo">
+        Conectamos tu mundo sin límites
+    </div>
+
+    <div class="fibra">
+        <i class="fa-solid fa-wifi"></i>
+    </div>
+
+    <p class="descripcion">
+        Disfrutá de una experiencia de conexión rápida,
+        estable y confiable para tu hogar, trabajo,
+        entretenimiento y todos tus dispositivos.
+    </p>
+
+    <div class="beneficios">
+
+        <div class="beneficio">
+            <i class="fa-solid fa-tv"></i>
+            <h3>Streaming</h3>
+            <p>Películas, series y contenido online sin interrupciones.</p>
+        </div>
+
+        <div class="beneficio">
+            <i class="fa-solid fa-gamepad"></i>
+            <h3>Gaming</h3>
+            <p>Experiencia fluida para jugar en línea.</p>
+        </div>
+
+        <div class="beneficio">
+            <i class="fa-solid fa-laptop"></i>
+            <h3>Home Office</h3>
+            <p>Trabajá conectado con estabilidad y confianza.</p>
+        </div>
+
+        <div class="beneficio">
+            <i class="fa-solid fa-video"></i>
+            <h3>Videollamadas</h3>
+            <p>Comunicación clara para reuniones y clases.</p>
+        </div>
+
+    </div>
+
+   <div class="cta">
+
+    <a href="https://wa.me/595984931339" class="btn" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        Sapucai - 0984 931 339
+    </a>
+
+    <br><br>
+
+    <a href="https://wa.me/595983399215" class="btn" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        Valenzuela - 0983 399 215
+    </a>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
